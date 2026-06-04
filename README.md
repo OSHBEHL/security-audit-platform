@@ -33,4 +33,3 @@ A centralized observability and security auditing platform designed for organiza
 3.  **Principle of Least Privilege**: Access to the Loki/Grafana dashboard should be restricted via SSO/OIDC.
 
 ---
-*Built for the Tech Lead portfolio. Focuses on Resiliency, Compliance, and Security.*
